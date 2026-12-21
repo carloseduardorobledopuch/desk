@@ -1,0 +1,132 @@
+{
+ "apps": {
+  "aims": {
+   "hash": "63b049b67cd7f338",
+   "v": 177
+  },
+  "autopilot": {
+   "hash": "06ae22e2fe892eb5",
+   "v": 1
+  },
+  "belongings": {
+   "hash": "eabf658e08818b9f",
+   "v": 182
+  },
+  "notes": {
+   "hash": "e0dfde2b2941e55f",
+   "v": 172
+  },
+  "routine": {
+   "hash": "170232da795b1a6f",
+   "v": 210
+  },
+  "shops": {
+   "hash": "30965a96663e05da",
+   "v": 180
+  }
+ },
+ "files": {
+  "ai.js": {
+   "hash": "739bf77e525f7b8f",
+   "v": 8
+  },
+  "apps.js": {
+   "hash": "14d647108850cbc4",
+   "v": 288
+  },
+  "apps/aims/config.js": {
+   "hash": "394ace2c11e2c981",
+   "v": 7
+  },
+  "apps/belongings/config.js": {
+   "hash": "12890ab0474a739f",
+   "v": 5
+  },
+  "apps/notes/app.js": {
+   "hash": "a4161b3ccdf367de",
+   "v": 69
+  },
+  "apps/notes/library.js": {
+   "hash": "e0fed8cda5bb224e",
+   "v": 54
+  },
+  "apps/routine/actions.js": {
+   "hash": "06ddf2c956657b19",
+   "v": 45
+  },
+  "apps/routine/app.js": {
+   "hash": "82f216564fafc4ae",
+   "v": 105
+  },
+  "apps/routine/editor.js": {
+   "hash": "76a512f0410b6e91",
+   "v": 38
+  },
+  "apps/routine/model.js": {
+   "hash": "d8f27d8e3e5cf887",
+   "v": 68
+  },
+  "apps/routine/planner.js": {
+   "hash": "cbfdd3cb87a71bb0",
+   "v": 15
+  },
+  "apps/routine/screens.js": {
+   "hash": "d2457b99e156c7fe",
+   "v": 47
+  },
+  "apps/shops/config.js": {
+   "hash": "4edf1d27194b2fac",
+   "v": 7
+  },
+  "catalog.js": {
+   "hash": "2c80f51f21eb4786",
+   "v": 96
+  },
+  "connection.js": {
+   "hash": "2a971837138dedfc",
+   "v": 4
+  },
+  "keys.js": {
+   "hash": "b6655eba516899d5",
+   "v": 34
+  },
+  "lock.js": {
+   "hash": "33f005ae42d4e424",
+   "v": 12
+  },
+  "look.js": {
+   "hash": "15665a8135d5f0ea",
+   "v": 67
+  },
+  "manifest.json": {
+   "hash": "babde001854eb5cf",
+   "v": 2
+  },
+  "modal.js": {
+   "hash": "c7c65917154555b8",
+   "v": 35
+  },
+  "qr.js": {
+   "hash": "d7d883babe56f54d",
+   "v": 1
+  },
+  "shell.js": {
+   "hash": "53f801547b2ae7f9",
+   "v": 77
+  },
+  "time.js": {
+   "hash": "5fb3b5f84857813d",
+   "v": 3
+  },
+  "zone.js": {
+   "hash": "6b78134e0d6f8418",
+   "v": 7
+  }
+ },
+ "native": {
+  "SHELL": {
+   "hash": "3f8b219679db8856",
+   "v": 21
+  }
+ }
+}
